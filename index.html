@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saransh Sinha | Quantum ML Engineer & Web Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Saransh Sinha — Machine Learning Engineer and Web Developer. Explore projects, skills, certifications, and experience in AI/ML and full-stack development with a quantum space aesthetic.">
+  <meta name="keywords" content="Saransh Sinha, Machine Learning, Web Developer, Portfolio, AI, ML, Quantum Computing, React, Python">
+  <meta name="author" content="Saransh Sinha">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ═══ FIXED SPACE BACKGROUND CANVAS ═══ -->
+  <canvas id="space-canvas"></canvas>
+
+  <!-- ═══ QUANTUM BACKGROUND GRID ═══ -->
+  <div class="quantum-matrix" id="quantumMatrix"></div>
+
+  <!-- ═══ LOADING SCREEN ═══ -->
+  <div class="loader" id="loader">
+    <div class="quantum-spinner">
+      <div class="spinner-ring ring-1"></div>
+      <div class="spinner-ring ring-2"></div>
+      <div class="spinner-ring ring-3"></div>
+      <div class="loader-logo">SS</div>
+    </div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    <div class="loader-status">Initializing Qubits...</div>
+  </div>
+
+  <!-- ═══ SCROLL PROGRESS ═══ -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ═══ MOBILE NAV OVERLAY ═══ -->
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- ═══ NAVIGATION ═══ -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#landing" class="nav-logo">
+        <span class="logo-text">SS</span>
+        <span class="logo-glow"></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#landing" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="mobile-toggle" id="mobileToggle">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       PAGE 1 — LANDING / HERO (Black Hole Singularity)
+       ═══════════════════════════════════════════════════════════ -->
+  <section id="landing" class="section-space">
+    <canvas id="hero-canvas"></canvas>
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="hero-title">Saransh Sinha</h1>
+        <p class="hero-designation">Machine Learning and Web Development Intern &nbsp;|&nbsp; B.Tech CS (AIML) Student</p>
+        <p class="hero-intro">I am an aspiring Machine Learning Engineer and Web Developer with hands-on experience building full-stack applications and AI models. Over my recent internships, I have developed health kiosk systems, personalized search re-rankers, and interactive UI components. My strengths lie in blending robust backend machine learning pipelines with responsive frontend designs. I am currently focused on advancing my expertise in AI/ML solutions while pursuing my B.Tech in Computer Science. Let's build something impactful together.</p>
+
+        <div class="cta-buttons">
+          <a href="#about" class="cta-btn cta-primary">Explore My Work</a>
+          <a href="#contact" class="cta-btn cta-secondary">Get In Touch</a>
+        </div>
+
+        <div class="social-icons">
+          <!-- GitHub -->
+          <a href="https://github.com/Saranshsinha04" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <!-- LinkedIn -->
+          <a href="https://linkedin.com/in/saranshsinha" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <!-- Email -->
+          <a href="mailto:saranshsinha.04@gmail.com" class="social-icon" aria-label="Email">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 010 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       PAGE 2 — ABOUT ME
+       ═══════════════════════════════════════════════════════════ -->
+  <section id="about" class="section-deep">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title animate-on-scroll slide-up">About Me</h2>
+        <p class="section-subtitle animate-on-scroll slide-up stagger-1">Engineering intelligence, shaping interfaces</p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Left — Image -->
+        <div class="about-image-col">
+          <div class="about-image-wrapper animate-on-scroll">
+            <img src="images/profile_photo.png" alt="Saransh Sinha — Professional Photo" class="about-img">
+            <div class="quantum-scanner"></div>
+          </div>
+
+          <!-- Navigation Links -->
+          <div class="view-work-btns">
+            <a href="#experience" class="view-work-btn animate-on-scroll slide-up stagger-1">Work Experience <span class="btn-arrow">→</span></a>
+            <a href="#education" class="view-work-btn animate-on-scroll slide-up stagger-2">Education <span class="btn-arrow">→</span></a>
+            <a href="#projects" class="view-work-btn animate-on-scroll slide-up stagger-3">Projects <span class="btn-arrow">→</span></a>
+            <a href="#skills" class="view-work-btn animate-on-scroll slide-up stagger-4">Skills <span class="btn-arrow">→</span></a>
+            <a href="#certifications" class="view-work-btn animate-on-scroll slide-up stagger-5">Certifications <span class="btn-arrow">→</span></a>
+          </div>
+        </div>
+
+        <!-- Right — Text -->
+        <div class="about-text-col">
+          <p class="about-summary animate-on-scroll slide-right">I am a passionate B.Tech student in Computer Science (AIML) at the University of Petroleum and Energy Studies. With a dual focus on Machine Learning and Web Development, I specialize in creating intelligent, user-centric applications. I actively use tools like React, Tailwind CSS, PyTorch, and Scikit-learn to bring ideas to life. My academic background in science and technical rigor allow me to tackle complex problems, from optimizing K-means clustering models to troubleshooting and deploying seamless React applications. Beyond coding, my professional experience as a published Hindi writer and tutor enriches my communication and creative problem-solving skills. What sets me apart is my ability to bridge the gap between complex data models and highly accessible web experiences.</p>
+
+          <!-- Mission / Vision Cards (Replaced emojis with custom SVG vector glyphs) -->
+          <div class="mv-grid">
+            <div class="mv-card animate-on-scroll">
+              <div class="mv-icon">
+                <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2"></path></svg>
+              </div>
+              <h3 class="mv-title">Mission</h3>
+              <p class="mv-text">To engineer intelligent, scalable solutions that seamlessly integrate machine learning with intuitive web interfaces, driving meaningful user experiences.</p>
+            </div>
+            <div class="mv-card animate-on-scroll">
+              <div class="mv-icon">
+                <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"></path><circle cx="5" cy="5" r="1"></circle><circle cx="19" cy="5" r="1"></circle><circle cx="19" cy="19" r="1"></circle><circle cx="5" cy="19" r="1"></circle></svg>
+              </div>
+              <h3 class="mv-title">Vision</h3>
+              <p class="mv-text">To become a leading AI engineer and full-stack developer who transforms complex data into accessible, impactful digital products.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       PAGE 3 — WORK EXPERIENCE (Timeline with Quantum Nodes)
+       ═══════════════════════════════════════════════════════════ -->
+  <section id="experience" class="section-space">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title animate-on-scroll slide-up">Work Experience</h2>
+        <p class="section-subtitle animate-on-scroll slide-up stagger-1">Professional journey and contributions</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Role 1 — Tech AtrioCare -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card animate-on-scroll">
+            <div class="tc-left">
+              <div class="tc-company-badge">TA</div>
+            </div>
+            <div class="tc-right">
+              <h3 class="tc-role">Machine Learning and Web Development Intern</h3>
+              <p class="tc-company">Tech AtrioCare Pvt. Ltd.</p>
+              <div class="tc-meta">
+                <span>
+                  <svg class="meta-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  IIT-Delhi
+                </span>
+                <span>
+                  <svg class="meta-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                  June 2025 – Dec 2025
+                </span>
+                <span>
+                  <svg class="meta-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
+                  Internship
+                </span>
+              </div>
+
+              <h4 class="tc-section-title">Key Responsibilities</h4>
+              <ul class="tc-list">
+                <li>Implemented supervised and unsupervised algorithms, including DB-Scan, Random Forest, KNN, K-Means, and Hierarchical Clustering.</li>
+                <li>Executed data preprocessing, exploratory data analysis, visualization, and model evaluation using NumPy, Pandas, Scikit-learn, Matplotlib, and Seaborn.</li>
+                <li>Redesigned official company website (techatriocare.com) with React and Tailwind CSS to enhance responsiveness and layout consistency.</li>
+                <li>Utilized Git and GitHub for version control while collaborating closely with product and engineering teams.</li>
+              </ul>
+
+              <h4 class="tc-section-title">Key Achievements</h4>
+              <ul class="tc-list">
+                <li>Built a Health Kiosk system for real-world deployment at the Hauz Khas Metro Station as part of a public-facing healthcare initiative.</li>
+                <li>Developed product website (VSync) and an internal web-based interactive game (VanniX) for demonstrations by implementing game logic and animations.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Role 2 — Swawlamban Trust -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card animate-on-scroll">
+            <div class="tc-left">
+              <div class="tc-company-badge">ST</div>
+            </div>
+            <div class="tc-right">
+              <h3 class="tc-role">Graphic Design Intern</h3>
+              <p class="tc-company">Swawlamban Trust</p>
+              <div class="tc-meta">
+                <span>
+                  <svg class="meta-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  Gurgaon
+                </span>
+                <span>
+                  <svg class="meta-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                  June 2024 – July 2024
+                </span>
+                <span>
+                  <svg class="meta-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
+                  Internship
+                </span>
+              </div>
+
+              <h4 class="tc-section-title">Key Responsibilities</h4>
+              <ul class="tc-list">
+                <li>Designed posters, cards, and promotional creatives for campaigns.</li>
+              </ul>
+
+              <h4 class="tc-section-title">Key Achievements</h4>
+              <ul class="tc-list">
+                <li>Contributed to increasing social media reach to 10,000+ views on Facebook.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       PAGE 4 — EDUCATION
+       ═══════════════════════════════════════════════════════════ -->
+  <section id="education" class="section-deep">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title animate-on-scroll slide-up">Education</h2>
+        <p class="section-subtitle animate-on-scroll slide-up stagger-1">Academic foundation in Computer Science and AI</p>
+      </div>
+
+      <div class="edu-pathway-wrapper">
+        <div class="edu-connector-line">
+          <div class="edu-line-particle"></div>
+        </div>
+
+        <div class="edu-grid">
+          <!-- B.Tech -->
+          <div class="edu-card animate-on-scroll">
+            <div class="edu-card-glow"></div>
+            <div class="edu-header">
+              <div class="edu-icon">
+                <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><ellipse cx="12" cy="12" rx="3" ry="9" transform="rotate(30 12 12)"></ellipse><ellipse cx="12" cy="12" rx="3" ry="9" transform="rotate(-30 12 12)"></ellipse></svg>
+              </div>
+              <div>
+                <h3 class="edu-degree">Bachelor of Technology in Computer Science (AIML)</h3>
+                <p class="edu-school">University of Petroleum and Energy Studies</p>
+                <p class="edu-meta">
+                  <svg class="meta-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  Dehradun &nbsp;·&nbsp; 
+                  <svg class="meta-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                  Aug 2023 – May 2027 &nbsp;·&nbsp; Full-time
+                </p>
+              </div>
+            </div>
+            <div class="edu-body">
+              <h4>Key Highlights</h4>
+              <ul class="edu-highlights">
+                <li>Specialized in Artificial Intelligence and Machine Learning.</li>
+                <li>Built foundational knowledge in computer science principles and software engineering.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Senior Secondary -->
+          <div class="edu-card animate-on-scroll">
+            <div class="edu-card-glow"></div>
+            <div class="edu-header">
+              <div class="edu-icon">
+                <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="3"></circle><circle cx="5" cy="19" r="3"></circle><circle cx="19" cy="19" r="3"></circle><line x1="12" y1="8" x2="6.5" y2="16.5"></line><line x1="12" y1="8" x2="17.5" y2="16.5"></line><line x1="8" y1="19" x2="16" y2="19"></line></svg>
+              </div>
+              <div>
+                <h3 class="edu-degree">Senior Secondary Education</h3>
+                <p class="edu-school">Lions Public School</p>
+                <p class="edu-meta">
+                  <svg class="meta-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  Gurgaon &nbsp;·&nbsp; 
+                  <svg class="meta-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                  2021 – 2022 &nbsp;·&nbsp; Full-time
+                </p>
+              </div>
+            </div>
+            <div class="edu-body">
+              <h4>Key Highlights</h4>
+              <ul class="edu-highlights">
+                <li>Completed foundational secondary education with a focus on core subjects.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       PAGE 5 — PROJECTS
+       ═══════════════════════════════════════════════════════════ -->
+  <section id="projects" class="section-space">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title animate-on-scroll slide-up">Projects</h2>
+        <p class="section-subtitle animate-on-scroll slide-up stagger-1">Featured work in AI/ML and Web Development</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 — Personalized Search Re-Ranker -->
+        <div class="project-card" data-animate="project">
+          <div class="project-panel-left animate-on-scroll">
+            <div class="project-image-wrapper">
+              <img src="images/projects/reranker.png" alt="Personalized Search Re-Ranker" class="project-card-img">
+            </div>
+            <h3 class="project-title">Personalized Search Re-Ranker</h3>
+            <p class="project-type">AI / ML Application</p>
+            <p class="project-date">
+              <svg class="meta-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+              Jan 2026 – May 2026
+            </p>
+          </div>
+          <div class="project-panel-right animate-on-scroll">
+            <p class="project-desc">Built a personalized search re-ranking system using a Chrome Extension, FastAPI, and Sentence-BERT.</p>
+
+            <p class="outcome-label">Key Outcomes</p>
+            <div class="outcome-list">
+              <div class="outcome-item">
+                <span class="outcome-number">1</span>
+                <span class="outcome-text">Implemented semantic ranking using transformer embeddings and cosine similarity.</span>
+              </div>
+              <div class="outcome-item">
+                <span class="outcome-number">2</span>
+                <span class="outcome-text">Developed click, skip, and dwell-time tracking for personalized learning.</span>
+              </div>
+              <div class="outcome-item">
+                <span class="outcome-number">3</span>
+                <span class="outcome-text">Created a PyTorch fine-tuning pipeline using user interaction data.</span>
+              </div>
+            </div>
+
+            <div class="tech-tags">
+              <span class="tech-tag">FastAPI</span>
+              <span class="tech-tag">PyTorch</span>
+              <span class="tech-tag">Sentence-BERT</span>
+              <span class="tech-tag">Chrome Extension</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 — V-Sync SaaS Landing Platform -->
+        <div class="project-card" data-animate="project">
+          <div class="project-panel-left animate-on-scroll">
+            <div class="project-image-wrapper">
+              <img src="images/projects/vsync.png" alt="V-Sync SaaS Landing Platform" class="project-card-img">
+            </div>
+            <h3 class="project-title">V-Sync SaaS Landing Platform</h3>
+            <p class="project-type">Web Development</p>
+            <p class="project-date">
+              <svg class="meta-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+              Feb 2025 – Jun 2025
+            </p>
+          </div>
+          <div class="project-panel-right animate-on-scroll">
+            <p class="project-desc">Built a modern and responsive SaaS landing platform with a strong focus on UI/UX, accessibility, and performance.</p>
+
+            <p class="outcome-label">Key Outcomes</p>
+            <div class="outcome-list">
+              <div class="outcome-item">
+                <span class="outcome-number">1</span>
+                <span class="outcome-text">Designed modular and reusable React components to maintain scalability and clean architecture.</span>
+              </div>
+              <div class="outcome-item">
+                <span class="outcome-number">2</span>
+                <span class="outcome-text">Implemented responsive layouts and interactive sections to enhance user engagement across desktop and mobile devices.</span>
+              </div>
+              <div class="outcome-item">
+                <span class="outcome-number">3</span>
+                <span class="outcome-text">Optimized rendering and styling using Tailwind CSS to improve load times and ensure design consistency.</span>
+              </div>
+            </div>
+
+            <div class="tech-tags">
+              <span class="tech-tag">React.js</span>
+              <span class="tech-tag">Tailwind CSS</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       PAGE 6 — SKILLS
+       ═══════════════════════════════════════════════════════════ -->
+  <section id="skills" class="section-deep">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title animate-on-scroll slide-up">Skills</h2>
+        <p class="section-subtitle animate-on-scroll slide-up stagger-1">Technical proficiency across languages, frameworks, and tools</p>
+      </div>
+
+      <!-- Skills Tab Menu (Transition Menu) -->
+      <div class="skills-tab-menu animate-on-scroll slide-up">
+        <button class="skills-tab-btn active" data-target="languages">
+          <svg class="tab-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline><line x1="12" y1="4" x2="12" y2="20"></line></svg>
+          <span>Languages</span>
+        </button>
+        <button class="skills-tab-btn" data-target="frameworks">
+          <svg class="tab-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><line x1="10" y1="6.5" x2="14" y2="6.5"></line><line x1="6.5" y1="10" x2="6.5" y2="14"></line><line x1="17.5" y1="10" x2="17.5" y2="14"></line><line x1="10" y1="17.5" x2="14" y2="17.5"></line></svg>
+          <span>Frameworks</span>
+        </button>
+        <button class="skills-tab-btn" data-target="libraries">
+          <svg class="tab-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"></circle><path d="M12 2v8M12 14v8M2 12h8M14 12h8M5.5 5.5l4.5 4.5M14 14l4.5 4.5M18.5 5.5l-4.5 4.5M10 14l-4.5 4.5"></path></svg>
+          <span>Libraries</span>
+        </button>
+        <button class="skills-tab-btn" data-target="tools">
+          <svg class="tab-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="4"></rect><line x1="6" y1="2" x2="6" y2="6"></line><line x1="18" y1="2" x2="18" y2="6"></line><line x1="6" y1="18" x2="6" y2="22"></line><line x1="18" y1="18" x2="18" y2="22"></line><line x1="2" y1="6" x2="6" y2="6"></line><line x1="2" y1="18" x2="6" y2="18"></line><line x1="18" y1="6" x2="22" y2="6"></line><line x1="18" y1="18" x2="22" y2="18"></line><circle cx="12" cy="12" r="3"></circle></svg>
+          <span>Tools</span>
+        </button>
+      </div>
+
+      <!-- Skills Display Panels -->
+      <div class="skills-display-container">
+        
+        <!-- Languages Panel -->
+        <div class="skills-panel active" id="panel-languages">
+          <div class="skill-card">
+            <div class="skill-card-header">
+              <div class="skill-card-icon">
+                <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline><line x1="12" y1="4" x2="12" y2="20"></line></svg>
+              </div>
+              <h3 class="skill-card-title">Programming Languages</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-name-row">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-percent" data-target="90">0%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-width="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-name-row">
+                  <span class="skill-name">Java</span>
+                  <span class="skill-percent" data-target="85">0%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-width="85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-name-row">
+                  <span class="skill-name">HTML/CSS &amp; JavaScript</span>
+                  <span class="skill-percent" data-target="85">0%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-width="85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-name-row">
+                  <span class="skill-name">SQL &amp; C</span>
+                  <span class="skill-percent" data-target="80">0%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-width="80"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Frameworks Panel -->
+        <div class="skills-panel hidden" id="panel-frameworks">
+          <div class="skill-card">
+            <div class="skill-card-header">
+              <div class="skill-card-icon">
+                <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><line x1="10" y1="6.5" x2="14" y2="6.5"></line><line x1="6.5" y1="10" x2="6.5" y2="14"></line><line x1="17.5" y1="10" x2="17.5" y2="14"></line><line x1="10" y1="17.5" x2="14" y2="17.5"></line></svg>
+              </div>
+              <h3 class="skill-card-title">Web Frameworks</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-name-row">
+                  <span class="skill-name">React.js</span>
+                  <span class="skill-percent" data-target="90">0%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-width="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-name-row">
+                  <span class="skill-name">Node.js &amp; Express</span>
+                  <span class="skill-percent" data-target="80">0%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-width="80"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Libraries Panel -->
+        <div class="skills-panel hidden" id="panel-libraries">
+          <div class="skill-card">
+            <div class="skill-card-header">
+              <div class="skill-card-icon">
+                <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"></circle><path d="M12 2v8M12 14v8M2 12h8M14 12h8M5.5 5.5l4.5 4.5M14 14l4.5 4.5M18.5 5.5l-4.5 4.5M10 14l-4.5 4.5"></path></svg>
+              </div>
+              <h3 class="skill-card-title">AI &amp; Data Libraries</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-name-row">
+                  <span class="skill-name">Scikit-learn</span>
+                  <span class="skill-percent" data-target="90">0%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-width="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-name-row">
+                  <span class="skill-name">Pandas &amp; NumPy</span>
+                  <span class="skill-percent" data-target="90">0%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-width="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-name-row">
+                  <span class="skill-name">PyTorch</span>
+                  <span class="skill-percent" data-target="85">0%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-width="85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-name-row">
+                  <span class="skill-name">Matplotlib &amp; Seaborn</span>
+                  <span class="skill-percent" data-target="80">0%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-width="80"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Developer Tools Panel -->
+        <div class="skills-panel hidden" id="panel-tools">
+          <div class="skill-card">
+            <div class="skill-card-header">
+              <div class="skill-card-icon">
+                <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="4"></rect><line x1="6" y1="2" x2="6" y2="6"></line><line x1="18" y1="2" x2="18" y2="6"></line><line x1="6" y1="18" x2="6" y2="22"></line><line x1="18" y1="18" x2="18" y2="22"></line><line x1="2" y1="6" x2="6" y2="6"></line><line x1="2" y1="18" x2="6" y2="18"></line><line x1="18" y1="6" x2="22" y2="6"></line><line x1="18" y1="18" x2="22" y2="18"></line><circle cx="12" cy="12" r="3"></circle></svg>
+              </div>
+              <h3 class="skill-card-title">Developer &amp; IDE Tools</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-name-row">
+                  <span class="skill-name">Git &amp; GitHub</span>
+                  <span class="skill-percent" data-target="90">0%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-width="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-name-row">
+                  <span class="skill-name">VS Code &amp; PyCharm</span>
+                  <span class="skill-percent" data-target="90">0%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-width="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-name-row">
+                  <span class="skill-name">IntelliJ &amp; Eclipse</span>
+                  <span class="skill-percent" data-target="80">0%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-width="80"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       PAGE 7 — CERTIFICATIONS
+       ═══════════════════════════════════════════════════════════ -->
+  <section id="certifications" class="section-space">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title animate-on-scroll slide-up">Certifications</h2>
+        <p class="section-subtitle animate-on-scroll slide-up stagger-1">Professional credentials and continuous learning</p>
+      </div>
+
+      <div class="cert-grid">
+        <!-- Machine Learning Fundamentals -->
+        <div class="cert-card animate-on-scroll" style="--cert-rotate: -1.5deg;">
+          <div class="cert-img-wrapper">
+            <img src="images/certificates/ml_fundamentals.png" alt="Machine Learning Fundamentals Certificate" class="cert-img">
+          </div>
+          <div class="cert-body">
+            <h3 class="cert-title">Machine Learning Fundamentals</h3>
+            <p class="cert-provider">
+              <span class="cert-badge">ML</span>
+              Certificate of Completion
+            </p>
+          </div>
+        </div>
+
+        <!-- React Development -->
+        <div class="cert-card animate-on-scroll" style="--cert-rotate: 1.8deg;">
+          <div class="cert-img-wrapper">
+            <img src="images/certificates/react_development.png" alt="React Development Certificate" class="cert-img">
+          </div>
+          <div class="cert-body">
+            <h3 class="cert-title">React Development</h3>
+            <p class="cert-provider">
+              <span class="cert-badge">RD</span>
+              Certificate of Completion
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       PAGE 8 — ACHIEVEMENTS (Featuring a spinning Pulsar Star)
+       ═══════════════════════════════════════════════════════════ -->
+  <section id="achievements" class="section-deep">
+    <!-- Spinning Neutron Pulsar Container -->
+    <div class="neutron-pulsar-wrapper">
+      <div class="pulsar-core"></div>
+      <div class="pulsar-jet jet-left"></div>
+      <div class="pulsar-jet jet-right"></div>
+      <div class="pulsar-aurora"></div>
+    </div>
+
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title animate-on-scroll slide-up">Achievements &amp; Recognition</h2>
+        <p class="section-subtitle animate-on-scroll slide-up stagger-1">Celebrating milestones in technology and academic excellence.</p>
+      </div>
+
+      <!-- Stat Counters -->
+      <div class="achievement-stats">
+        <div class="stat-box animate-on-scroll scale-in stagger-1">
+          <div class="stat-number"><span class="counter" data-target="1">0</span><span class="stat-suffix">+</span></div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="stat-box animate-on-scroll scale-in stagger-2">
+          <div class="stat-number"><span class="counter" data-target="2">0</span><span class="stat-suffix">+</span></div>
+          <div class="stat-label">Certifications</div>
+        </div>
+        <div class="stat-box animate-on-scroll scale-in stagger-3">
+          <div class="stat-number"><span class="counter" data-target="2">0</span></div>
+          <div class="stat-label">Projects</div>
+        </div>
+        <div class="stat-box animate-on-scroll scale-in stagger-4">
+          <div class="stat-number"><span class="counter" data-target="1">0</span></div>
+          <div class="stat-label">Awards</div>
+        </div>
+      </div>
+
+      <!-- Achievement Cards -->
+      <div class="achievement-grid">
+        <div class="achievement-card animate-on-scroll">
+          <div class="achievement-img-wrapper">
+            <img src="images/achievements/social_media_impact.png" alt="High Social Media Impact" class="achievement-img">
+          </div>
+          <div class="achievement-body">
+            <div class="achievement-badge">
+              <span class="achievement-badge-icon">
+                <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              </span>
+              Professional · 2024
+            </div>
+            <h3 class="achievement-title">High Social Media Impact</h3>
+            <p class="achievement-org">Swawlamban Trust</p>
+            <p class="achievement-year">2024</p>
+            <p class="achievement-desc">Contributed to increasing social media reach to 10,000+ views on Facebook for designed campaigns.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       PAGE 9 — CONTACT (Interactive Quantum Interface)
+       ═══════════════════════════════════════════════════════════ -->
+  <section id="contact" class="section-space">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title animate-on-scroll slide-up">Let's Connect</h2>
+        <p class="section-subtitle animate-on-scroll slide-up stagger-1">I'm always open to new opportunities and collaborations</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Left — Contact Form -->
+        <div class="contact-form-card animate-on-scroll">
+          <h3 class="contact-form-title">Send Me a Message</h3>
+          <p class="contact-form-subtitle">Fill out the form and I'll get back to you shortly.</p>
+
+          <form id="contactForm" action="https://formsubmit.co/saranshsinha.04@gmail.com" method="POST">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_next" value="#">
+            <input type="hidden" name="_template" value="table">
+
+            <div class="form-group">
+              <input type="text" name="name" class="form-input" id="formName" placeholder=" " required>
+              <label for="formName" class="form-label">Full Name</label>
+              <div class="form-underline"></div>
+            </div>
+
+            <div class="form-group">
+              <input type="email" name="email" class="form-input" id="formEmail" placeholder=" " required>
+              <label for="formEmail" class="form-label">Email Address</label>
+              <div class="form-underline"></div>
+            </div>
+
+            <div class="form-group">
+              <input type="text" name="subject" class="form-input" id="formSubject" placeholder=" " required>
+              <label for="formSubject" class="form-label">Subject</label>
+              <div class="form-underline"></div>
+            </div>
+
+            <div class="form-group">
+              <textarea name="message" class="form-textarea" id="formMessage" placeholder=" " required></textarea>
+              <label for="formMessage" class="form-label">Message</label>
+              <div class="form-underline"></div>
+            </div>
+
+            <button type="submit" class="form-submit-btn" id="submitBtn">Send Message</button>
+          </form>
+        </div>
+
+        <!-- Right — Contact Info -->
+        <div class="contact-info-card animate-on-scroll">
+          <h3 class="contact-info-title">Contact Information</h3>
+          <p class="contact-info-subtitle">Let's talk about everything!</p>
+
+          <div class="contact-rows">
+            <a href="mailto:saranshsinha.04@gmail.com" class="contact-row">
+              <div class="contact-icon-wrapper">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div>
+                <div class="contact-text-label">Email</div>
+                <div class="contact-text">saranshsinha.04@gmail.com</div>
+              </div>
+            </a>
+
+            <a href="tel:+918076916068" class="contact-row">
+              <div class="contact-icon-wrapper">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <div>
+                <div class="contact-text-label">Phone</div>
+                <div class="contact-text">+91 8076916068</div>
+              </div>
+            </a>
+
+            <div class="contact-row">
+              <div class="contact-icon-wrapper">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <div>
+                <div class="contact-text-label">Location</div>
+                <div class="contact-text">Gurgaon, India</div>
+              </div>
+            </div>
+
+            <div class="contact-divider"></div>
+
+            <div class="contact-social-row">
+              <a href="https://linkedin.com/in/saranshsinha" target="_blank" rel="noopener" class="contact-social-link" aria-label="LinkedIn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              </a>
+              <a href="https://github.com/Saranshsinha04" target="_blank" rel="noopener" class="contact-social-link" aria-label="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-logo">Saransh Sinha</div>
+      <p class="footer-tagline">Bridging the gap between intelligent data structures and quantum-grade web systems.</p>
+
+      <div class="footer-socials">
+        <a href="https://github.com/Saranshsinha04" target="_blank" rel="noopener" class="footer-social-icon" aria-label="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/saranshsinha" target="_blank" rel="noopener" class="footer-social-icon" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+        </a>
+        <a href="mailto:saranshsinha.04@gmail.com" class="footer-social-icon" aria-label="Email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </a>
+      </div>
+
+      <p class="footer-copy">&copy; 2026 Saransh Sinha. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ═══ BACK TO TOP ═══ -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
